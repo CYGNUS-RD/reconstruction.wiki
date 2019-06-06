@@ -2,10 +2,9 @@
 
 Here you can find some information about CYGNO analysis algorithm (**Under Construction**)
 
-
-* [Overview](https://github.com/igorabritta/analysis/wiki/1.-Overview)
-* [Data Aquisition](https://github.com/igorabritta/analysis/wiki/2.-Data-Acquisition)
-* [Image Pre-Processing](https://github.com/igorabritta/analysis/wiki/3.-PreProcessing)
-* [Clustering Algorithm](https://github.com/igorabritta/analysis/wiki/4.-Clustering-Algorithm)
-* [Variable Reconstruction](https://github.com/igorabritta/analysis/wiki/5.-Variable-Reconstruction)
-* [Classification](https://github.com/igorabritta/analysis/wiki/6.-Classification)
+* [Overview](https://github.com/CYGNUS-RD/analysis/wiki/1.-Overview)
+* [Data Aquisition](https://github.com/CYGNUS-RD/analysis/wiki/2.-Data-Acquisition)
+* [Image Pre-Processing](https://github.com/CYGNUS-RD/analysis/wiki/3.-PreProcessing)
+* [Clustering Algorithm](https://github.com/CYGNUS-RD/analysis/wiki/4.-Clustering-Algorithm)
+* [Variable Reconstruction](https://github.com/CYGNUS-RD/analysis/wiki/5.-Variable-Reconstruction)
+* [Classification](https://github.com/CYGNUS-RD/analysis/wiki/6.-Classification)
