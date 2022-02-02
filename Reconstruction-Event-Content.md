@@ -2,12 +2,12 @@
 
 | Collection | Description |
 | - | - |
-| [**cmos**](#cmos) | integral counts of the full CMOS sensor |
+| [**cmos**](#cmos) | CMOS sensor block |
 | [**event**](#event) | event number |
 | [**pedestal**](#pedestal) | run number used for pedestal subtraction |
 | [**redpix**](#redpix) | x coordinate of the pixel |
 | [**run**](#run) | run number |
-| [**sc**](#sc) | number of pixels of the cluster, without zero-suppression |
+| [**sc**](#sc) | reconstructed Super-Cluster block |
 
 # Events detail
 
