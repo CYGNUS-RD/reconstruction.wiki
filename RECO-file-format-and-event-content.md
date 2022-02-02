@@ -4,4 +4,8 @@ Typical blocks are:
 * reduced pixels (**redpix**)
 * pmt (**pmt**)
 
+# ROOT tree contents description
 [In this table](Reconstruction-Event-Content) you can find a table with a brief description of the variables.
+
+# ROOT tree contents size
+[This is the breakdown of the event size](Reconstruction-Event-Size), estimated on a run taken at LNF overground with LIME with strong 55Fe source.
