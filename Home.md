@@ -1,2 +1,2 @@
-* [How to setup the python libraries at LNGS (prerequisite)]
+* [How to setup the python libraries at LNGS (prerequisite)](https://github.com/CYGNUS-RD/reconstruction/wiki/Setup-python-environment-(only-the-first-time))
 * [How to login to LNGS, setup the reconstruction code]
