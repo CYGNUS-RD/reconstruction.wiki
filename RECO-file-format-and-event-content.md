@@ -1,5 +1,7 @@
 The output of the reconstruction chain are plain ROOT trees, with global event information (run, event, global sensor variables) and arrays of variables for different blocks. 
 Typical blocks are:
-* superclusters (*sc* prefix)
-* reduced pixels (*redpix*)
-* pmt (*pmt*)
+* superclusters (**sc** prefix)
+* reduced pixels (**redpix**)
+* pmt (**pmt**)
+
+[In this table](eventcontent.md) you can find a table with a brief description of the variables.
