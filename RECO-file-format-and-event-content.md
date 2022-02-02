@@ -4,4 +4,4 @@ Typical blocks are:
 * reduced pixels (**redpix**)
 * pmt (**pmt**)
 
-[In this table](eventcontent.md) you can find a table with a brief description of the variables.
+[In this table](Reconstruction-Event-Content) you can find a table with a brief description of the variables.
