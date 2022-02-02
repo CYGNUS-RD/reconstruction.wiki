@@ -5,7 +5,7 @@
 | [**cmos**](#cmos) | CMOS sensor block |
 | [**event**](#event) | event number |
 | [**pedestal**](#pedestal) | run number used for pedestal subtraction |
-| [**redpix**](#redpix) | x coordinate of the pixel |
+| [**redpix**](#redpix) | Collection of Reduced Pixels (i.e. all pixels passing the selection in modules_config/reco_eventcontent.txt |
 | [**run**](#run) | run number |
 | [**sc**](#sc) | reconstructed Super-Cluster block |
 
