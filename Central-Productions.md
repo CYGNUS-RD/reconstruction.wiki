@@ -4,6 +4,9 @@
 
 | **Name** | **git branch** | **Frozen Git Tag** |
 | ---------|----------------|--------------------|
-| Winter 22| autumn21       |        V8          |
+| Winter 22| [autumn21](https://github.com/CYGNUS-RD/reconstruction/tree/autumn21)       | [Winter22](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22) |
 
 </td></tr></table>
+
+* The **git branch** identifies the developing branch of the code (evolving), i.e. the major type of algorithms used
+* The **Frozen Git Tag** identifies the snapshot of the code and configs used to make a given production, for reproducibility
