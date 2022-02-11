@@ -2,9 +2,9 @@
 
 # Central RECO productions
 
-| **Name** | **git branch** | **Frozen Git Tag** |
-| ---------|----------------|--------------------|
-| Winter 22| [autumn21](https://github.com/CYGNUS-RD/reconstruction/tree/autumn21)       | [Winter22](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22) |
+| **Name** | **git branch** | **Frozen Git Tag** | **Location at LNGS** |
+| ---------|----------------|--------------------|------------------------|
+| Winter 22| [autumn21](https://github.com/CYGNUS-RD/reconstruction/tree/autumn21)       | [Winter22](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22) | `/nfs/cygno2/CYGNO_RECO/Winter22Prod` |
 
 </td></tr></table>
 
