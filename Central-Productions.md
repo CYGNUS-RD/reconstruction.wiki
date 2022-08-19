@@ -5,6 +5,7 @@
 | **Name** | **git branch** | **Frozen Git Tag** | **Location at LNGS** |
 | ---------|----------------|--------------------|------------------------|
 | Winter 22| [autumn21](https://github.com/CYGNUS-RD/reconstruction/tree/autumn21)       | [Winter22](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22) | `/nfs/cygno2/CYGNO_RECO/Winter22Prod` |
+| Summer 22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/bkgdata` |
 
 </td></tr></table>
 
