@@ -2,10 +2,14 @@
 
 # Central RECO productions
 
-| **Name** | **git branch** | **Frozen Git Tag** | **Location at LNGS** |
-| ---------|----------------|--------------------|------------------------|
-| Winter 22| [autumn21](https://github.com/CYGNUS-RD/reconstruction/tree/autumn21)       | [Winter22](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22) | `/nfs/cygno2/CYGNO_RECO/Winter22Prod` |
-| Summer 22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/bkgdata` |
+| **Name** | **git branch** | **Frozen Git Tag** | **Location at LNGS** | **Description** |
+| ---------|----------------|--------------------|----------------------|-----------------|
+| Winter 22| [autumn21](https://github.com/CYGNUS-RD/reconstruction/tree/autumn21)       | [Winter22](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22) | `/nfs/cygno2/CYGNO_RECO/Winter22Prod` | Main LIME data at LNF |
+| Summer 22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/bkgdata` | Runs [1700-2308] taken during Summer 22 |
+| Summer22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/lnfdata_rereco` | Runs [5862-5867] reconstructed with `summer22` tag [presentation](https://agenda.infn.it/event/33310/contributions/184018/attachments/98775/136839/2022-11-03-lngs-bkg.pdf) |
+| Summer22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/sensor_only` | Runs [2436-2478] LNGS pedestals taken with camera-only with cap | - |
+| Summer22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/water_cooled_pedestals` | Runs [2481-2795] LNGS water-cooled pedestals | - |
+
 
 </td></tr></table>
 
