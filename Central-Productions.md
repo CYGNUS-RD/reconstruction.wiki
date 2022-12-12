@@ -4,7 +4,7 @@
 
 | **Name** | **git branch** | **Frozen Git Tag** | **Location at LNGS** | **Location on CLOUD** | **Description** |
 | ---------|----------------|--------------------|----------------------|-----------------|----------------|
-| Winter 22| [autumn21](https://github.com/CYGNUS-RD/reconstruction/tree/autumn21)       | [Winter22](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22) | `/nfs/cygno2/CYGNO_RECO/Winter22Prod` | - | Main LIME data at LNF |
+| Winter 22| [autumn21](https://github.com/CYGNUS-RD/reconstruction/tree/autumn21)       | [Winter22](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22) | `/nfs/cygno2/CYGNO_RECO/Winter22Prod` | [cygno-analysis/RECO/Winter22](https://minio.cloud.infn.it/minio/cygno-analysis/RECO/Winter22/) | Main LIME data at LNF |
 | Summer 22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/bkgdata` | - | Runs [1700-2308] taken during Summer 22 |
 | Summer22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/lnfdata_rereco` | - | Runs [5862-5867] reconstructed with `summer22` tag [presentation](https://agenda.infn.it/event/33310/contributions/184018/attachments/98775/136839/2022-11-03-lngs-bkg.pdf) |
 | Summer22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/sensor_only` | - | Runs [2436-2478] LNGS pedestals taken with camera-only with cap |
