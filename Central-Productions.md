@@ -10,6 +10,7 @@
 | Summer22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/sensor_only` | - | Runs [2436-2478] LNGS pedestals taken with camera-only with cap |
 | Summer22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/water_cooled_pedestals` | - | Runs [2481-2795] LNGS water-cooled pedestals |
 | Autumn22 | [autumn22](https://github.com/CYGNUS-RD/reconstruction/tree/autumn22) | [Autumn22](https://github.com/CYGNUS-RD/reconstruction/tree/Autumn22) | `/nfs/cygno2/CYGNO_RECO/Autumn22Prod/lime_postLS1` | [cygno-analysis/RECO/Autumn22](https://minio.cloud.infn.it/minio/cygno-analysis/RECO/Autumn22/) | Runs [3001-6774] at LNGS, see [gdoc](https://docs.google.com/spreadsheets/d/1y7KhjmAxXEgcvzMv9v3c0u9ivZVylWp7Z_pY3zyL9F8/edit?usp=sharing) | 
+| Winter23 | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23) | [Winter23] | `/nfs/cygno2/CYGNO_RECO/Winter23Prod/lime_Run2/Chunks` | [cygno-analysis/RECO/Winter23](https://minio.cloud.infn.it/minio/cygno-analysis/RECO/Winter23) | Run2 - runs [6861-9797] |
 
 
 </td></tr></table>
