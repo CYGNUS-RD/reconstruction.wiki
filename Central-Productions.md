@@ -10,7 +10,7 @@
 | Summer22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/sensor_only` | - | Runs [2436-2478] LNGS pedestals taken with camera-only with cap |
 | Summer22 | [summer22](https://github.com/CYGNUS-RD/reconstruction/tree/summer22) | [Summer22](https://github.com/CYGNUS-RD/reconstruction/tree/Summer22) | `/nfs/cygno2/CYGNO_RECO/Summer22Prod/water_cooled_pedestals` | - | Runs [2481-2795] LNGS water-cooled pedestals |
 | Autumn22 | [autumn22](https://github.com/CYGNUS-RD/reconstruction/tree/autumn22) | [Autumn22](https://github.com/CYGNUS-RD/reconstruction/tree/Autumn22) | `/nfs/cygno2/CYGNO_RECO/Autumn22Prod/lime_postLS1` | [cygno-analysis/RECO/Autumn22](https://minio.cloud.infn.it/minio/cygno-analysis/RECO/Autumn22/) | Runs [3001-6774] at LNGS, see [gdoc](https://docs.google.com/spreadsheets/d/1y7KhjmAxXEgcvzMv9v3c0u9ivZVylWp7Z_pY3zyL9F8/edit?usp=sharing) | 
-| Winter23 | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23) | [Winter23] | `/nfs/cygno2/CYGNO_RECO/Winter23Prod/lime_Run2/Chunks` | [cygno-analysis/RECO/Winter23](https://minio.cloud.infn.it/minio/cygno-analysis/RECO/Winter23) | Run2 - runs [6861-12191] at LNGS, see [slide 2 of this](https://agenda.infn.it/event/33589/contributions/185522/attachments/102686/143524/Run%202%20-%20status%2009-03-23.pdf) |
+| Winter23 | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23) | [Winter23](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22-pp1) | `/nfs/cygno2/CYGNO_RECO/Winter23Prod/lime_Run2/Chunks` | [cygno-analysis/RECO/Winter23](https://minio.cloud.infn.it/minio/cygno-analysis/RECO/Winter23) | Run2 - runs [6861-12191] at LNGS, see [slide 2 of this](https://agenda.infn.it/event/33589/contributions/185522/attachments/102686/143524/Run%202%20-%20status%2009-03-23.pdf) |
 
 
 </td></tr></table>
@@ -27,6 +27,7 @@
 | **Post processing contents** | **Frozen Git Tag** | **Location at LNGS** | **Notes** |
 | -----------------------------|--------------------|----------------------|-----------|
 | Regression energy | [Winter22-pp1](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22-pp1) | `/nfs/cygno2/CYGNO_RECO/Winter22Prod/friends-pp1/` | [Link to presentation](https://agenda.infn.it/event/30558/contributions/164981/attachments/88942/119306/2022-03-10-LimeEnergyRegressionUpdate.pdf) |
+| Regression for energy and Z | [Winter23](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22-pp1) | `/nfs/cygno2/CYGNO_RECO/Winter23Prod/lime_Run2/ChunksTransferred/Friends/` | [PR 210](https://github.com/CYGNUS-RD/reconstruction/pull/210), [PR211](https://github.com/CYGNUS-RD/reconstruction/pull/211) |
 
 </td></tr></table>
 
