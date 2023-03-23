@@ -24,10 +24,10 @@
 
 # Central Post-Processing productions
 
-| **Post processing contents** | **Frozen Git Tag** | **Location at LNGS** | **Notes** |
-| -----------------------------|--------------------|----------------------|-----------|
-| Regression energy | [Winter22-pp1](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22-pp1) | `/nfs/cygno2/CYGNO_RECO/Winter22Prod/friends-pp1/` | [Link to presentation](https://agenda.infn.it/event/30558/contributions/164981/attachments/88942/119306/2022-03-10-LimeEnergyRegressionUpdate.pdf) |
-| Regression for energy and Z | [Winter23](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22-pp1) | `/nfs/cygno2/CYGNO_RECO/Winter23Prod/lime_Run2/ChunksTransferred/Friends/` | [PR 210](https://github.com/CYGNUS-RD/reconstruction/pull/210), [PR211](https://github.com/CYGNUS-RD/reconstruction/pull/211) |
+| **Post processing contents** | **Frozen Git Tag** | **Location at LNGS** | **Location on CLOUD** | **Notes** |
+| -----------------------------|--------------------|----------------------|-----------------------|-----------|
+| Regression energy | [Winter22-pp1](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22-pp1) | `/nfs/cygno2/CYGNO_RECO/Winter22Prod/friends-pp1/` | - | [Link to presentation](https://agenda.infn.it/event/30558/contributions/164981/attachments/88942/119306/2022-03-10-LimeEnergyRegressionUpdate.pdf) |
+| Regression for energy and Z | [Winter23-pp1](https://github.com/CYGNUS-RD/reconstruction/tree/Winter22-pp1) | `/nfs/cygno2/CYGNO_RECO/Winter23Prod/lime_Run2/ChunksTransferred/Friends/` | [cygno-analysis/RECO/Winter23PP1](https://minio.cloud.infn.it/minio/cygno-analysis/RECO/Winter23/FriendsPP1/) | [PR 210](https://github.com/CYGNUS-RD/reconstruction/pull/210), [PR211](https://github.com/CYGNUS-RD/reconstruction/pull/211) |
 
 </td></tr></table>
 
