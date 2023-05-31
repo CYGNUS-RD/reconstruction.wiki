@@ -1,6 +1,12 @@
-<table align="center"><tr><td align="center" width="9999">
+# Recipe for Run2:
 
-# Central RECO productions
+For LNGS Run2 data, it is recommended to use the **Winter23** main trees of the central reconstruction production in the table below, and the 
+**Winter23-pp1** friend trees for the energy regression correction. To use the variables of the two trees together, one can use the "friend" tree method for ROOT trees. 
+In the friend trees for Winter23-pp1 there is also the z estimate per cluster, but it is still considered to be biased toward the z~25cm, so use it with care. 
+
+# Central RECO productions (main ROOT trees)
+
+<table align="center"><tr><td align="center" width="9999">
 
 | **Name** | **git branch** | **Frozen Git Tag** | **Location at LNGS** | **Location on CLOUD** | **Description** |
 | ---------|----------------|--------------------|----------------------|-----------------|----------------|
@@ -19,10 +25,9 @@
 * The **Frozen Git Tag** identifies the snapshot of the code and configs used to make a given production, for reproducibility
 
 
+# Central Post-Processing productions
 
 <table align="center"><tr><td align="center" width="9999">
-
-# Central Post-Processing productions
 
 | **Post processing contents** | **Frozen Git Tag** | **Location at LNGS** | **Location on CLOUD** | **Notes** |
 | -----------------------------|--------------------|----------------------|-----------------------|-----------|
