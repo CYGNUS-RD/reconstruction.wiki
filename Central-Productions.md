@@ -26,9 +26,9 @@
 
 ## Recipe for Run2:
 
-For LNGS Run2 data, it is recommended to use the **Winter23** main trees of the central reconstruction production in the table below, and the 
+* For LNGS Run2 data, it is recommended to use the **Winter23** main trees of the central reconstruction production in the table below, and the 
 **Winter23-pp1** friend trees for the energy regression correction. To use the variables of the two trees together, one can use the "friend" tree method for ROOT trees. 
-In the friend trees for Winter23-pp1 there is also the z estimate per cluster, but it is still considered to be biased toward the z~25cm, so use it with care. 
+* In the friend trees for Winter23-pp1 there is also the z estimate per cluster, but it is still considered to be biased toward the z~25cm, so use it with care. 
 
 
 
