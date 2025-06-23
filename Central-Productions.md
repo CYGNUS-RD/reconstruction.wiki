@@ -7,9 +7,12 @@
 | Run1 | [autumn22](https://github.com/CYGNUS-RD/reconstruction/tree/autumn22)       | [Autumn22](https://github.com/CYGNUS-RD/reconstruction/tree/Autumn22) | cygno-analysis/RECO/Autumn22 | Run1 data LIME. Runs 3000 - 5921 |
 | Run2 | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23)      | [Winter23-patch2](https://github.com/CYGNUS-RD/reconstruction/tree/Winter23-patch2) | Run2 data LIME. Runs 7792 - 11175 |
 | Run3 | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23)        | [JoanD'Arc](https://github.com/CYGNUS-RD/reconstruction/releases/tag/Reco_v2.1.0_JoanDArc) | cygno-analysis/RECO/Run3 | Run3 data LIME with PMT integrated. Runs 17816 - 39638 |
-| Run4 | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23)         | [JoanD'Arc](https://github.com/CYGNUS-RD/reconstruction/releases/tag/Reco_v2.1.0_JoanDArc)  | cygno-analysis/RECO/Run4| Run4 data LIME with PMT integrated. Runs 40781 - 56883 |
-| Run5 | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23)        | Commit ac2cf45 (Merge PR 258) | cygno-analysis/RECO/Autumn22 | Run1 data LIME. Runs 3000 - 5921 |
-| Beyond Run5 | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23)        | Commit ac2cf45 (Merge PR 258) | cygno-analysis/RECO/Autumn22 | Run1 data LIME. Runs 3000 - 5921 |
+| Run4 (40781 - 40918) | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23)         | [JoanD'Arc](https://github.com/CYGNUS-RD/reconstruction/releases/tag/Reco_v2.1.0_JoanDArc)  | cygno-analysis/RECO/Run4 | Run4 data LIME stability only camera. |
+| Run4 (40919 - 48054)| [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23)         | [JoanD'Arc](https://github.com/CYGNUS-RD/reconstruction/releases/tag/Reco_v2.1.0_JoanDArc)  | cygno-analysis/RECO/Run4_hadded | Run4 data LIME with PMT integrated. |
+| Run4 (48055 - 50891) | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23)         | [JoanD'Arc](https://github.com/CYGNUS-RD/reconstruction/releases/tag/Reco_v2.1.0_JoanDArc)  | cygno-analysis/RECO/ReRun4_PMT| Run4 data LIME with PMT integrated. |
+| Run4 (50892 - 56883) | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23)         | [JoanD'Arc](https://github.com/CYGNUS-RD/reconstruction/releases/tag/Reco_v2.1.0_JoanDArc)  | cygno-analysis/RECO/Run4| Run4 data LIME with PMT integrated.|
+| Run5 | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23)        | Commit ac2cf45 (Merge PR 258) | cygno-analysis/RECO/Run5 | Run5 data LIME with PMT. Runs 56894 - 96372 |
+| Beyond Run5 | [winter23](https://github.com/CYGNUS-RD/reconstruction/tree/winter23)        | Commit ac2cf45 (Merge PR 258) | cygno-analysis/RECO/Run5| Tests after Run5 data LIME. Runs 96372 - 121726|
 
 </td></tr></table>
 
